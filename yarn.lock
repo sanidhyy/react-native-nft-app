@@ -1242,10 +1242,10 @@
     base64-js "^1.2.3"
     xmlbuilder "^14.0.0"
 
-"@expo/plist@^0.10.2":
-  version "0.10.2"
-  resolved "https://registry.yarnpkg.com/@expo/plist/-/plist-0.10.2.tgz#c96d5ed5b54aca61002b3cd263980a5e16e43685"
-  integrity sha512-kaCDdGLtezkt5s1w7iCaISNJ+RkNac/1yBYYE8XyXLSJu3czGHZKzJGQ8fFOrpEGm6GdlIHFpzVeiF01ZVyHyg==
+"@expo/plist@^0.10.3":
+  version "0.10.3"
+  resolved "https://registry.yarnpkg.com/@expo/plist/-/plist-0.10.3.tgz#f6eab6a071ae4821109d25305fa32917f5563aac"
+  integrity sha512-gzjViMC/vfSt4UCyATZ1pyGziEFRofN51Ra0I/UwI7FL08dLtfqiW67e1UF1G11jP6B+j45KIgw9hU56xAMTpQ==
   dependencies:
     "@xmldom/xmldom" "^0.8.8"
     xmlbuilder "^15.1.1"
@@ -1483,10 +1483,10 @@
     sudo-prompt "^9.0.0"
     wcwidth "^1.0.1"
 
-"@react-native/asset-utils@0.88.1":
-  version "0.88.1"
-  resolved "https://registry.yarnpkg.com/@react-native/asset-utils/-/asset-utils-0.88.1.tgz#b830a8914dda0c445dae929a23ed053cbe137115"
-  integrity sha512-BLb5FF7NgggGYiCsA7KKkK2qFhn0K+6iGXOI+4Ucd+G7Robzw9Gt4WsWwxLt+Od+G+/hyqfz8ASokyWFZ6VcLw==
+"@react-native/asset-utils@0.88.2":
+  version "0.88.2"
+  resolved "https://registry.yarnpkg.com/@react-native/asset-utils/-/asset-utils-0.88.2.tgz#a719c020b8108a28fe06b6bff94d6eb0ffd4aa9e"
+  integrity sha512-pgCxATgFs5rR7f61ZluwEIW4WDc3qH9HlFqY9NxBO02SgoO9pfhMG/RmDu3TlVLprsfXGLb5hStbd2VEnnARCg==
 
 "@react-native/assets@1.0.0":
   version "1.0.0"
@@ -2732,16 +2732,16 @@ expo-updates-interface@~58.0.1:
   resolved "https://registry.yarnpkg.com/expo-updates-interface/-/expo-updates-interface-58.0.1.tgz#4ae8a38332e7f036ba45b3cb9ea865b5fd6552f2"
   integrity sha512-OF+3BtMXtUsXWDfpHVNus9yHpx7WjMwjxDfeeN9LQBYSq/UtYmNNHBSfzChYTuqljWFSOAHRfsDykV9EB73Wlg==
 
-expo-updates@~58.0.22:
-  version "58.0.22"
-  resolved "https://registry.yarnpkg.com/expo-updates/-/expo-updates-58.0.22.tgz#3be8a8c49df42a614fd4a19996585c123f7f3f28"
-  integrity sha512-ceGlQ+C1fKX+cOEd4tg+/IP0YNdPrRYBScLUoNaV5f9ABEUypsWNTfruFDkBeKv1YdbDLdGahyXhDk2B8Fa+Zg==
+expo-updates@~58.0.25:
+  version "58.0.25"
+  resolved "https://registry.yarnpkg.com/expo-updates/-/expo-updates-58.0.25.tgz#e00460e3613a48a4e4abe28fd2d88312ac85bff0"
+  integrity sha512-ug2uv17Gs9M0a+GzS0VjYRIiO6Zx71Ectcs2n/bahar2/cIgONlQYG7RdqbVy1F4qMtgYy+BXjYDecjBlYAyTQ==
   dependencies:
     "@expo/code-signing-certificates" "^0.0.7"
     "@expo/env" "^2.6.0"
-    "@expo/plist" "^0.10.2"
+    "@expo/plist" "^0.10.3"
     "@expo/spawn-async" "^1.8.0"
-    "@react-native/asset-utils" "0.88.1"
+    "@react-native/asset-utils" "0.88.2"
     arg "^4.1.0"
     chalk "^4.1.2"
     debug "^4.3.4"
